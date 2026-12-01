@@ -221,7 +221,7 @@ Create a virtual environment and install the Python project, its test dependenci
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e ".[dev]" uvicorn
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]" "uvicorn[standard]"
 ```
 
 Copy `.env.example` to `.env` and configure authentication before starting the server or creating the first administrator. Set `ADMIN_DATABASE_URL` to a database intended for this instance; if omitted, the application uses `data/db/admin.db`. Keep `.env` out of version control.
